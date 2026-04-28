@@ -1,0 +1,171 @@
+:root {
+    --primary: #1b5e20;
+    --accent: #ff6f00;
+    --bg: #fdfdfd;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--bg);
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+}
+
+main {
+    flex: 1 0 auto;
+}
+
+.nav-extended {
+    background: var(--primary) !important;
+    box-shadow: none;
+}
+
+/* Home Styling */
+.hero-v2 {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1533900298318-6b8da08a523e?auto=format&fit=crop&q=80&w=1200');
+    background-size: cover;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.feature-card {
+    border: none;
+    border-radius: 15px;
+    padding: 20px;
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+}
+
+.icon-box {
+    width: 70px;
+    height: 70px;
+    background: #e8f5e9;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+}
+
+/* Catalog/Plaza Styling */
+.plaza-card {
+    cursor: pointer;
+    border-radius: 15px;
+    transition: 0.3s;
+    border-left: 5px solid var(--primary);
+}
+
+.plaza-card:hover {
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.product-img {
+    height: 180px;
+    object-fit: cover;
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* UI Components */
+.btn-round {
+    border-radius: 25px;
+    text-transform: none;
+    font-weight: 600;
+}
+
+.modal {
+    border-radius: 20px;
+}
+
+.badge-price {
+    background: var(--accent);
+    color: white;
+    padding: 4px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+#detalles-plaza {
+    display: none;
+    animation: fadeIn 0.5s;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* Estilo para que el PDF se vea limpio */
+.pdf-header {
+    display: none;
+    text-align: center;
+    color: #1b5e20;
+    margin-bottom: 20px;
+}
+
+/* Color del texto por defecto */
+.tabs .tab a {
+    color: rgba(255, 255, 255, 0.7) !important;
+    /* Blanco con transparencia */
+    font-weight: 500;
+}
+
+/* Color cuando pasas el mouse (Hover) */
+.tabs .tab a:hover {
+    color: #fff !important;
+    /* Blanco puro */
+}
+
+/* Color cuando la pestaña está activa o seleccionada */
+.tabs .tab a.active {
+    color: #fff !important;
+    background-color: rgba(255, 255, 255, 0.1);
+    /* Un fondo ligero opcional */
+}
+
+/* Cambiar el color de la línea de abajo (el indicador) */
+.tabs .indicator {
+    background-color: #fff !important;
+}
+
+
+/* Optimización estética de Senior  para el panel de comprador*/
+.card {
+    transition: transform .3s ease-in-out;
+    border: none;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05) !important;
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.border-radius-10 {
+    border-radius: 15px !important;
+}
+
+.icon-area i {
+    font-size: 4rem !important;
+}
+
+.card-title {
+    font-weight: 600 !important;
+    margin-top: 15px !important;
+    color: #2e7d32;
+    /* Green Darken 3 */
+}
